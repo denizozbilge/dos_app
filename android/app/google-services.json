@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "363360603073",
+    "project_id": "dosapp-890ad",
+    "storage_bucket": "dosapp-890ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363360603073:android:ade009470569e328ddbd40",
+        "android_client_info": {
+          "package_name": "com.denizozbilgesigorta.dos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8Kxs2G_fP-4PyPzpJYDlteG2G0Msp49o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363360603073:android:2153cd4acfaa73e5ddbd40",
+        "android_client_info": {
+          "package_name": "com.example.dos_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8Kxs2G_fP-4PyPzpJYDlteG2G0Msp49o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
